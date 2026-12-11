@@ -1,0 +1,1201 @@
+review_id,customer_id,product_id,review_date,rating,review_text
+1,329,2,2025-10-03,5,Great product and fast delivery.
+2,336,10,2024-03-03,5,"Excellent  quality, highly recommended."
+3,470,6,2025-06-22,3,"Average experience, nothing special."
+4,498,8,2025-02-21,3,Decent  quality for the price.
+5,419,9,2025-02-15,4,Good quality  but delivery was slow.
+6,477,11,2024-02-28,5,Great product and fast delivery.
+7,205,5,2025-11-24,5,"Excellent  quality, highly recommended."
+8,114,7,2025-12-19,3,"Average experience, nothing special."
+9,43,8,2025-12-20,5,"Excellent  quality, highly recommended."
+10,263,11,2025-09-01,5,"Excellent  quality, highly recommended."
+11,189,2,2024-07-28,5,Great product and fast delivery.
+12,385,6,2024-03-10,1,"Very poor quality, stopped working quickly."
+13,499,2,2024-02-02,5,"Excellent  quality, highly recommended."
+14,69,2,2025-01-19,3,"Average experience, nothing special."
+15,271,10,2024-06-24,2,Customer support did not respond.
+16,447,8,2024-12-08,5,"Excellent  quality, highly recommended."
+17,101,4,2024-12-01,2,Delivery was late and box was damaged.
+18,88,9,2025-02-05,5,Great product and fast delivery.
+19,200,3,2024-03-16,1,Received the wrong item and refund is pending.
+20,208,1,2024-05-26,5,"Value for money, very happy."
+21,258,12,2024-03-23,4,"Nice product, packaging could be better."
+22,326,3,2024-11-06,4,"Nice product, packaging could be better."
+23,363,10,2024-11-27,4,"Nice product, packaging could be better."
+24,24,11,2024-01-21,5,"Excellent  quality, highly recommended."
+25,393,7,2024-06-06,5,"Value for money, very happy."
+26,83,12,2025-03-17,4,Good quality  but delivery was slow.
+27,251,5,2025-03-09,4,Good quality  but delivery was slow.
+28,96,7,2025-10-02,1,"Terrible  experience, will not buy again."
+29,150,4,2024-08-14,3,Product is okay but support was slow.
+30,494,4,2024-02-09,5,"Value for money, very happy."
+31,394,9,2024-12-20,3,"Average experience, nothing special."
+32,482,6,2025-04-08,4,"Nice product, packaging could be better."
+33,380,6,2025-02-27,4,Good quality  but delivery was slow.
+34,196,2,2025-02-12,3,"Average experience, nothing special."
+35,482,11,2024-08-15,3,"Average experience, nothing special."
+36,99,12,2025-08-11,4,Good quality  but delivery was slow.
+37,129,6,2024-03-21,5,"Excellent  quality, highly recommended."
+38,212,11,2025-02-21,3,Decent  quality for the price.
+39,7,11,2025-10-24,4,Good quality  but delivery was slow.
+40,324,12,2025-09-08,3,Decent  quality for the price.
+41,417,10,2025-03-02,5,"Excellent  quality, highly recommended."
+42,462,3,2024-01-06,5,"Value for money, very happy."
+43,395,8,2025-07-04,5,"Excellent  quality, highly recommended."
+44,490,1,2025-06-23,4,Good quality  but delivery was slow.
+45,325,1,2024-07-06,4,Good quality  but delivery was slow.
+46,344,1,2024-08-27,1,"Very poor quality, stopped working quickly."
+47,287,1,2024-07-06,2,Customer support did not respond.
+48,58,1,2024-11-18,5,"Value for money, very happy."
+49,54,6,2024-11-04,4,"Nice product, packaging could be better."
+50,432,3,2025-04-02,4,Good quality  but delivery was slow.
+51,464,7,2024-10-28,5,"Excellent  quality, highly recommended."
+52,473,11,2025-04-08,4,"Works well, slightly expensive."
+53,293,8,2024-04-10,4,Good quality  but delivery was slow.
+54,90,12,2024-04-22,5,"Excellent  quality, highly recommended."
+55,363,9,2024-06-23,5,Great product and fast delivery.
+56,469,8,2025-04-26,5,"Value for money, very happy."
+57,93,5,2024-12-13,4,"Nice product, packaging could be better."
+58,249,3,2025-06-05,1,"Very poor quality, stopped working quickly."
+59,429,10,2024-01-24,5,Great product and fast delivery.
+60,51,1,2024-05-02,3,Decent  quality for the price.
+61,14,12,2025-06-02,4,"Nice product, packaging could be better."
+62,6,3,2025-01-20,4,Good quality  but delivery was slow.
+63,17,9,2024-04-27,5,"Excellent  quality, highly recommended."
+64,397,6,2025-03-12,3,"Average experience, nothing special."
+65,389,2,2024-12-09,5,"Excellent  quality, highly recommended."
+66,328,9,2024-04-22,4,"Nice product, packaging could be better."
+67,447,4,2024-04-15,4,"Works well, slightly expensive."
+68,367,11,2024-09-22,5,Great product and fast delivery.
+69,77,9,2025-05-10,5,"Value for money, very happy."
+70,268,2,2025-02-18,5,"Excellent  quality, highly recommended."
+71,414,12,2024-11-05,4,"Nice product, packaging could be better."
+72,150,11,2024-07-15,3,Decent  quality for the price.
+73,360,10,2025-07-05,4,"Works well, slightly expensive."
+74,157,5,2024-04-11,3,Product is okay but support was slow.
+75,198,4,2024-01-06,5,Great product and fast delivery.
+76,441,7,2024-05-27,1,Received the wrong item and refund is pending.
+77,22,9,2025-03-16,2,Quality is below expectations.
+78,328,8,2025-08-27,5,"Value for money, very happy."
+79,289,7,2024-07-16,5,Great product and fast delivery.
+80,102,12,2025-11-25,3,"Average experience, nothing special."
+81,408,9,2024-04-21,3,Product is okay but support was slow.
+82,183,3,2025-12-11,4,"Works well, slightly expensive."
+83,127,12,2024-10-08,1,"Terrible  experience, will not buy again."
+84,412,4,2024-12-07,5,"Excellent  quality, highly recommended."
+85,434,3,2024-04-17,3,Product is okay but support was slow.
+86,174,2,2025-03-25,4,Good quality  but delivery was slow.
+87,95,11,2025-02-19,4,"Nice product, packaging could be better."
+88,457,4,2024-04-15,5,"Excellent  quality, highly recommended."
+89,189,5,2024-04-17,4,"Works well, slightly expensive."
+90,202,1,2024-07-24,4,"Nice product, packaging could be better."
+91,460,12,2024-02-01,5,"Value for money, very happy."
+92,10,8,2025-09-06,2,Quality is below expectations.
+93,431,9,2025-02-28,3,Decent  quality for the price.
+94,491,6,2024-12-12,5,Great product and fast delivery.
+95,26,11,2024-11-07,2,Delivery was late and box was damaged.
+96,60,6,2025-06-02,4,"Nice product, packaging could be better."
+97,239,1,2024-08-04,4,Good quality  but delivery was slow.
+98,46,10,2025-08-23,5,Great product and fast delivery.
+99,32,4,2025-11-14,1,"Very poor quality, stopped working quickly."
+100,78,9,2025-08-18,4,Good quality  but delivery was slow.
+101,300,5,2025-05-24,5,"Excellent  quality, highly recommended."
+102,326,6,2025-08-23,4,"Works well, slightly expensive."
+103,56,6,2024-10-09,4,Good quality  but delivery was slow.
+104,161,11,2024-08-04,4,"Nice product, packaging could be better."
+105,54,6,2024-11-22,5,Great product and fast delivery.
+106,397,4,2024-05-08,3,"Average experience, nothing special."
+107,430,4,2024-01-22,5,Great product and fast delivery.
+108,88,1,2024-02-01,5,"Value for money, very happy."
+109,274,12,2024-01-10,3,Decent  quality for the price.
+110,353,9,2025-06-18,4,"Nice product, packaging could be better."
+111,136,5,2024-09-05,5,"Excellent  quality, highly recommended."
+112,406,2,2025-10-13,5,"Excellent  quality, highly recommended."
+113,321,2,2025-07-19,5,Great product and fast delivery.
+114,392,7,2024-02-01,2,Delivery was late and box was damaged.
+115,457,4,2024-02-28,5,"Excellent  quality, highly recommended."
+116,70,6,2025-09-17,3,"Average experience, nothing special."
+117,358,9,2024-01-04,5,"Excellent  quality, highly recommended."
+118,253,1,2024-02-09,3,Decent  quality for the price.
+119,78,12,2024-05-23,3,"Average experience, nothing special."
+120,251,4,2024-09-20,3,"Average experience, nothing special."
+121,85,4,2024-01-20,4,"Works well, slightly expensive."
+122,424,6,2025-01-07,5,Great product and fast delivery.
+123,193,12,2025-07-09,3,Decent  quality for the price.
+124,15,7,2025-04-26,1,Received the wrong item and refund is pending.
+125,102,1,2024-09-20,4,Good quality  but delivery was slow.
+126,346,8,2025-08-14,3,Product is okay but support was slow.
+127,42,4,2025-02-05,4,Good quality  but delivery was slow.
+128,141,5,2024-11-23,2,Quality is below expectations.
+129,158,3,2025-02-26,4,Good quality  but delivery was slow.
+130,377,4,2025-03-04,3,Product is okay but support was slow.
+131,57,7,2024-08-03,4,Good quality  but delivery was slow.
+132,131,3,2025-12-26,2,Quality is below expectations.
+133,494,10,2025-11-08,4,Good quality  but delivery was slow.
+134,382,9,2025-02-03,4,Good quality  but delivery was slow.
+135,74,8,2025-12-20,4,Good quality  but delivery was slow.
+136,184,10,2024-11-10,3,Decent  quality for the price.
+137,56,1,2024-11-10,4,"Nice product, packaging could be better."
+138,111,1,2025-03-20,4,"Works well, slightly expensive."
+139,353,3,2024-08-16,5,"Value for money, very happy."
+140,39,3,2025-06-17,4,"Works well, slightly expensive."
+141,1,2,2024-02-20,4,"Works well, slightly expensive."
+142,484,10,2024-11-14,3,"Average experience, nothing special."
+143,156,5,2024-01-06,4,Good quality  but delivery was slow.
+144,20,7,2025-11-28,5,"Excellent  quality, highly recommended."
+145,287,8,2025-09-07,5,"Value for money, very happy."
+146,260,1,2024-01-14,5,"Excellent  quality, highly recommended."
+147,158,10,2025-06-23,5,"Excellent  quality, highly recommended."
+148,91,6,2025-10-27,2,Customer support did not respond.
+149,233,2,2024-03-15,4,"Nice product, packaging could be better."
+150,87,10,2025-02-28,4,"Works well, slightly expensive."
+151,153,8,2024-06-05,4,Good quality  but delivery was slow.
+152,219,10,2025-08-12,4,Good quality  but delivery was slow.
+153,138,4,2024-08-20,1,Received the wrong item and refund is pending.
+154,29,7,2024-12-26,3,Decent  quality for the price.
+155,185,10,2024-06-01,5,"Excellent  quality, highly recommended."
+156,478,5,2024-06-08,4,Good quality  but delivery was slow.
+157,250,4,2025-12-25,4,Good quality  but delivery was slow.
+158,4,10,2024-09-03,5,"Value for money, very happy."
+159,263,4,2025-07-28,4,"Nice product, packaging could be better."
+160,317,4,2025-05-24,4,"Works well, slightly expensive."
+161,299,2,2024-01-04,4,"Works well, slightly expensive."
+162,455,8,2024-08-25,4,Good quality  but delivery was slow.
+163,496,11,2025-02-21,4,Good quality  but delivery was slow.
+164,355,4,2025-12-17,4,"Nice product, packaging could be better."
+165,350,2,2025-10-16,1,Received the wrong item and refund is pending.
+166,397,1,2025-08-12,3,Decent  quality for the price.
+167,337,7,2024-03-16,4,"Nice product, packaging could be better."
+168,467,10,2024-10-02,5,"Excellent  quality, highly recommended."
+169,323,4,2025-07-22,5,"Value for money, very happy."
+170,37,10,2024-03-06,4,Good quality  but delivery was slow.
+171,250,1,2025-07-10,2,Quality is below expectations.
+172,200,2,2025-12-16,3,Decent  quality for the price.
+173,343,10,2024-11-19,5,"Excellent  quality, highly recommended."
+174,137,9,2024-03-08,4,"Works well, slightly expensive."
+175,66,10,2025-10-27,3,Product is okay but support was slow.
+176,324,11,2024-04-10,4,"Nice product, packaging could be better."
+177,159,3,2024-03-24,3,"Average experience, nothing special."
+178,353,7,2025-04-18,5,"Value for money, very happy."
+179,396,10,2025-01-13,5,"Value for money, very happy."
+180,494,12,2025-01-19,5,"Value for money, very happy."
+181,222,9,2025-12-27,5,"Value for money, very happy."
+182,109,3,2025-02-01,4,Good quality  but delivery was slow.
+183,440,9,2025-06-09,3,Product is okay but support was slow.
+184,62,6,2025-01-22,2,Delivery was late and box was damaged.
+185,271,4,2025-09-07,2,Customer support did not respond.
+186,42,11,2025-02-13,1,"Very poor quality, stopped working quickly."
+187,247,7,2024-02-05,5,"Excellent  quality, highly recommended."
+188,39,6,2025-07-05,3,Decent  quality for the price.
+189,31,8,2024-06-20,4,"Works well, slightly expensive."
+190,292,5,2025-11-21,4,Good quality  but delivery was slow.
+191,387,2,2024-05-06,5,"Value for money, very happy."
+192,387,12,2025-05-02,3,Decent  quality for the price.
+193,189,7,2024-01-06,4,"Works well, slightly expensive."
+194,176,12,2025-01-10,2,Customer support did not respond.
+195,99,6,2025-03-04,5,Great product and fast delivery.
+196,246,10,2025-05-20,4,"Works well, slightly expensive."
+197,215,12,2024-12-12,3,"Average experience, nothing special."
+198,434,9,2025-05-08,1,Received the wrong item and refund is pending.
+199,240,5,2024-04-10,4,"Nice product, packaging could be better."
+200,321,4,2025-09-23,5,"Excellent  quality, highly recommended."
+201,45,3,2024-12-19,4,Good quality  but delivery was slow.
+202,425,10,2025-12-05,3,"Average experience, nothing special."
+203,133,9,2024-01-12,5,"Value for money, very happy."
+204,30,6,2025-04-06,4,"Nice product, packaging could be better."
+205,310,3,2025-08-01,5,Great product and fast delivery.
+206,19,11,2024-07-13,3,Product is okay but support was slow.
+207,121,4,2024-05-26,1,Received the wrong item and refund is pending.
+208,397,4,2024-12-16,5,"Value for money, very happy."
+209,327,12,2024-09-15,4,Good quality  but delivery was slow.
+210,497,6,2024-07-18,2,Delivery was late and box was damaged.
+211,439,2,2024-05-25,3,Decent  quality for the price.
+212,256,2,2024-01-07,2,Customer support did not respond.
+213,439,8,2024-03-03,5,"Excellent  quality, highly recommended."
+214,402,12,2025-01-07,3,Decent  quality for the price.
+215,420,9,2024-02-20,4,"Works well, slightly expensive."
+216,403,12,2024-01-15,4,"Nice product, packaging could be better."
+217,315,9,2024-02-25,3,Decent  quality for the price.
+218,287,2,2025-05-22,1,"Very poor quality, stopped working quickly."
+219,280,10,2024-09-05,5,"Value for money, very happy."
+220,494,8,2024-03-18,2,Customer support did not respond.
+221,17,2,2024-04-21,3,Product is okay but support was slow.
+222,352,4,2024-12-20,1,Received the wrong item and refund is pending.
+223,29,1,2025-01-11,5,"Excellent  quality, highly recommended."
+224,220,3,2025-05-03,1,"Terrible  experience, will not buy again."
+225,265,7,2024-01-15,4,"Nice product, packaging could be better."
+226,208,1,2025-10-05,4,"Works well, slightly expensive."
+227,348,5,2025-03-20,5,Great product and fast delivery.
+228,206,10,2025-07-13,5,"Value for money, very happy."
+229,207,10,2024-07-25,1,"Very poor quality, stopped working quickly."
+230,231,10,2025-07-22,3,Decent  quality for the price.
+231,22,4,2024-04-01,5,"Excellent  quality, highly recommended."
+232,202,1,2024-02-17,4,"Nice product, packaging could be better."
+233,107,9,2025-09-25,3,"Average experience, nothing special."
+234,215,9,2025-02-03,1,Received the wrong item and refund is pending.
+235,230,3,2024-09-02,3,Decent  quality for the price.
+236,16,10,2025-12-27,2,Customer support did not respond.
+237,340,2,2024-01-06,4,Good quality  but delivery was slow.
+238,115,1,2024-05-10,5,"Value for money, very happy."
+239,11,6,2024-02-15,2,Delivery was late and box was damaged.
+240,411,6,2025-10-15,5,"Excellent  quality, highly recommended."
+241,439,10,2025-07-10,4,Good quality  but delivery was slow.
+242,58,12,2024-12-07,5,Great product and fast delivery.
+243,410,9,2024-03-10,4,"Works well, slightly expensive."
+244,74,9,2024-11-17,5,Great product and fast delivery.
+245,489,3,2024-05-08,4,"Works well, slightly expensive."
+246,367,2,2024-12-11,2,Delivery was late and box was damaged.
+247,274,11,2025-12-11,2,Delivery was late and box was damaged.
+248,201,9,2025-12-26,3,Decent  quality for the price.
+249,275,1,2025-09-07,1,Received the wrong item and refund is pending.
+250,485,8,2024-10-17,5,"Value for money, very happy."
+251,76,1,2025-04-08,4,"Nice product, packaging could be better."
+252,378,3,2024-08-06,5,Great product and fast delivery.
+253,475,5,2024-01-13,2,Customer support did not respond.
+254,414,11,2024-01-14,3,Decent  quality for the price.
+255,390,11,2024-10-14,3,"Average experience, nothing special."
+256,323,1,2024-02-28,5,"Excellent  quality, highly recommended."
+257,182,9,2025-10-16,5,"Excellent  quality, highly recommended."
+258,236,5,2025-06-23,3,"Average experience, nothing special."
+259,210,10,2024-09-06,5,Great product and fast delivery.
+260,289,2,2024-04-24,5,Great product and fast delivery.
+261,288,2,2024-06-09,4,Good quality  but delivery was slow.
+262,55,5,2024-04-16,5,"Excellent  quality, highly recommended."
+263,192,3,2024-01-09,4,"Nice product, packaging could be better."
+264,176,10,2024-05-04,5,"Excellent  quality, highly recommended."
+265,425,5,2025-10-14,4,"Works well, slightly expensive."
+266,417,2,2025-07-09,4,Good quality  but delivery was slow.
+267,178,1,2024-03-25,3,Product is okay but support was slow.
+268,52,10,2025-11-25,5,"Value for money, very happy."
+269,412,6,2025-09-12,3,"Average experience, nothing special."
+270,190,9,2025-02-26,3,Product is okay but support was slow.
+271,180,6,2024-03-04,3,"Average experience, nothing special."
+272,330,2,2025-04-26,4,"Works well, slightly expensive."
+273,89,10,2024-03-13,4,Good quality  but delivery was slow.
+274,82,6,2025-07-12,4,"Nice product, packaging could be better."
+275,367,10,2025-06-14,5,"Excellent  quality, highly recommended."
+276,381,6,2025-09-02,3,"Average experience, nothing special."
+277,403,1,2025-12-20,3,Product is okay but support was slow.
+278,397,9,2024-07-13,4,Good quality  but delivery was slow.
+279,71,9,2025-08-09,4,Good quality  but delivery was slow.
+280,28,10,2025-12-08,4,"Nice product, packaging could be better."
+281,468,3,2024-09-25,2,Delivery was late and box was damaged.
+282,340,4,2024-10-26,2,Delivery was late and box was damaged.
+283,200,4,2024-08-18,3,Product is okay but support was slow.
+284,304,7,2025-05-13,4,"Nice product, packaging could be better."
+285,142,12,2024-11-22,3,"Average experience, nothing special."
+286,412,2,2024-02-03,5,"Value for money, very happy."
+287,99,12,2025-01-11,1,Received the wrong item and refund is pending.
+288,138,4,2025-10-23,4,"Nice product, packaging could be better."
+289,131,5,2025-10-09,4,"Nice product, packaging could be better."
+290,34,12,2024-01-15,2,Delivery was late and box was damaged.
+291,327,1,2025-02-28,4,Good quality  but delivery was slow.
+292,210,11,2024-11-04,3,Decent  quality for the price.
+293,237,2,2024-03-22,5,Great product and fast delivery.
+294,220,5,2025-03-19,3,Decent  quality for the price.
+295,73,9,2025-01-03,4,"Nice product, packaging could be better."
+296,378,11,2025-07-23,5,"Value for money, very happy."
+297,174,11,2025-12-08,5,Great product and fast delivery.
+298,171,5,2024-05-04,4,"Works well, slightly expensive."
+299,82,8,2025-01-01,4,"Nice product, packaging could be better."
+300,290,3,2024-04-20,4,"Works well, slightly expensive."
+301,467,1,2025-12-23,1,Received the wrong item and refund is pending.
+302,248,12,2025-10-21,5,"Excellent  quality, highly recommended."
+303,417,8,2024-02-21,5,"Excellent  quality, highly recommended."
+304,451,4,2024-06-25,5,"Value for money, very happy."
+305,377,9,2024-10-23,4,Good quality  but delivery was slow.
+306,430,3,2024-06-20,4,"Works well, slightly expensive."
+307,146,10,2025-11-03,4,"Works well, slightly expensive."
+308,131,2,2024-02-20,1,"Very poor quality, stopped working quickly."
+309,461,7,2024-11-18,4,"Nice product, packaging could be better."
+310,40,1,2025-06-15,3,Product is okay but support was slow.
+311,194,8,2024-02-23,5,"Value for money, very happy."
+312,434,3,2025-10-16,4,"Nice product, packaging could be better."
+313,401,3,2025-07-11,3,Decent  quality for the price.
+314,330,8,2024-01-12,5,"Value for money, very happy."
+315,304,5,2024-05-22,2,Customer support did not respond.
+316,218,4,2024-12-12,4,"Nice product, packaging could be better."
+317,163,7,2025-05-16,2,Customer support did not respond.
+318,339,1,2025-12-10,4,Good quality  but delivery was slow.
+319,217,11,2025-08-03,5,"Excellent  quality, highly recommended."
+320,107,5,2024-12-11,5,"Excellent  quality, highly recommended."
+321,72,7,2025-09-19,5,Great product and fast delivery.
+322,461,8,2025-06-20,4,"Works well, slightly expensive."
+323,27,8,2024-06-04,5,Great product and fast delivery.
+324,7,5,2024-10-16,5,"Value for money, very happy."
+325,329,7,2025-09-10,5,"Value for money, very happy."
+326,421,8,2024-02-08,5,Great product and fast delivery.
+327,123,2,2024-01-12,2,Quality is below expectations.
+328,442,8,2024-01-08,5,"Excellent  quality, highly recommended."
+329,338,8,2025-08-01,5,"Value for money, very happy."
+330,129,6,2025-01-27,2,Customer support did not respond.
+331,472,4,2024-01-07,4,Good quality  but delivery was slow.
+332,422,3,2024-07-21,2,Delivery was late and box was damaged.
+333,139,1,2024-04-03,4,Good quality  but delivery was slow.
+334,392,9,2025-12-09,5,Great product and fast delivery.
+335,240,9,2024-02-04,2,Customer support did not respond.
+336,333,12,2025-12-27,4,"Works well, slightly expensive."
+337,422,6,2024-04-10,4,"Works well, slightly expensive."
+338,345,7,2025-01-23,4,"Nice product, packaging could be better."
+339,249,2,2024-03-10,4,"Works well, slightly expensive."
+340,329,9,2024-03-11,5,Great product and fast delivery.
+341,175,2,2025-11-20,4,"Works well, slightly expensive."
+342,13,6,2024-02-21,5,"Value for money, very happy."
+343,122,7,2024-05-08,4,"Works well, slightly expensive."
+344,37,8,2024-11-03,5,"Value for money, very happy."
+345,173,10,2024-06-08,1,"Terrible  experience, will not buy again."
+346,120,3,2025-08-23,5,Great product and fast delivery.
+347,118,5,2025-02-14,5,"Value for money, very happy."
+348,29,7,2025-01-21,1,"Very poor quality, stopped working quickly."
+349,77,3,2024-05-20,3,"Average experience, nothing special."
+350,174,9,2024-11-24,3,Decent  quality for the price.
+351,198,1,2025-02-02,5,"Value for money, very happy."
+352,280,9,2024-11-05,5,Great product and fast delivery.
+353,239,11,2024-10-26,5,"Value for money, very happy."
+354,47,6,2025-07-02,4,"Works well, slightly expensive."
+355,264,8,2024-07-26,3,"Average experience, nothing special."
+356,42,11,2025-07-25,4,"Nice product, packaging could be better."
+357,215,2,2025-03-23,5,"Value for money, very happy."
+358,337,11,2025-01-17,5,Great product and fast delivery.
+359,42,4,2025-04-05,1,"Very poor quality, stopped working quickly."
+360,216,4,2025-05-20,1,"Very poor quality, stopped working quickly."
+361,159,11,2025-02-22,3,Product is okay but support was slow.
+362,421,6,2025-07-06,4,Good quality  but delivery was slow.
+363,67,9,2025-02-11,4,"Nice product, packaging could be better."
+364,134,4,2024-01-26,5,"Value for money, very happy."
+365,203,8,2024-05-05,3,Product is okay but support was slow.
+366,411,2,2025-03-02,5,"Value for money, very happy."
+367,115,1,2024-03-08,3,"Average experience, nothing special."
+368,19,3,2025-08-10,1,Received the wrong item and refund is pending.
+369,359,8,2025-08-15,3,"Average experience, nothing special."
+370,177,10,2025-01-17,5,Great product and fast delivery.
+371,423,10,2024-06-17,5,Great product and fast delivery.
+372,44,3,2025-01-20,4,Good quality  but delivery was slow.
+373,404,5,2024-08-18,4,"Works well, slightly expensive."
+374,432,4,2024-03-02,4,"Nice product, packaging could be better."
+375,495,11,2025-10-03,3,"Average experience, nothing special."
+376,68,12,2024-01-05,3,"Average experience, nothing special."
+377,228,10,2025-01-16,5,Great product and fast delivery.
+378,15,1,2024-11-18,5,"Excellent  quality, highly recommended."
+379,399,12,2025-09-15,4,Good quality  but delivery was slow.
+380,139,9,2024-03-23,4,Good quality  but delivery was slow.
+381,262,10,2025-07-12,2,Quality is below expectations.
+382,71,11,2025-08-26,1,Received the wrong item and refund is pending.
+383,452,7,2024-08-13,1,Received the wrong item and refund is pending.
+384,467,3,2024-01-18,5,"Value for money, very happy."
+385,6,10,2024-04-22,3,"Average experience, nothing special."
+386,167,1,2025-09-22,4,"Nice product, packaging could be better."
+387,309,9,2024-11-06,2,Quality is below expectations.
+388,126,9,2025-04-07,1,"Very poor quality, stopped working quickly."
+389,162,9,2025-06-09,2,Delivery was late and box was damaged.
+390,293,5,2024-07-10,5,Great product and fast delivery.
+391,365,3,2024-03-27,5,"Excellent  quality, highly recommended."
+392,376,8,2025-02-07,3,"Average experience, nothing special."
+393,463,11,2024-11-03,5,"Excellent  quality, highly recommended."
+394,18,9,2024-09-08,4,"Works well, slightly expensive."
+395,141,4,2025-10-21,1,Received the wrong item and refund is pending.
+396,312,1,2024-12-03,5,"Value for money, very happy."
+397,450,2,2025-11-14,4,"Works well, slightly expensive."
+398,234,4,2024-05-03,5,"Excellent  quality, highly recommended."
+399,71,8,2025-09-18,4,"Works well, slightly expensive."
+400,373,7,2025-12-24,4,"Works well, slightly expensive."
+401,121,3,2025-05-12,5,"Value for money, very happy."
+402,470,1,2025-01-05,4,"Works well, slightly expensive."
+403,307,3,2025-01-25,2,Quality is below expectations.
+404,448,11,2024-05-17,4,Good quality  but delivery was slow.
+405,34,8,2024-08-09,3,Decent  quality for the price.
+406,463,6,2025-08-26,5,"Excellent  quality, highly recommended."
+407,233,5,2025-07-28,3,"Average experience, nothing special."
+408,156,4,2024-10-06,5,"Value for money, very happy."
+409,427,3,2024-12-01,2,Delivery was late and box was damaged.
+410,108,3,2024-10-10,4,"Nice product, packaging could be better."
+411,5,11,2024-01-12,4,Good quality  but delivery was slow.
+412,141,7,2024-11-16,3,Decent  quality for the price.
+413,310,3,2024-06-16,5,"Excellent  quality, highly recommended."
+414,125,4,2025-06-06,3,Decent  quality for the price.
+415,443,9,2025-03-27,1,Received the wrong item and refund is pending.
+416,466,3,2024-04-12,5,"Value for money, very happy."
+417,409,9,2025-07-24,4,"Nice product, packaging could be better."
+418,199,6,2025-08-16,3,Product is okay but support was slow.
+419,460,11,2025-12-08,5,"Excellent  quality, highly recommended."
+420,410,11,2025-01-14,1,"Very poor quality, stopped working quickly."
+421,394,10,2024-05-07,3,"Average experience, nothing special."
+422,344,5,2025-11-13,4,"Works well, slightly expensive."
+423,165,7,2025-09-11,3,Product is okay but support was slow.
+424,6,3,2024-06-21,4,Good quality  but delivery was slow.
+425,376,6,2024-12-08,3,Decent  quality for the price.
+426,209,2,2024-06-08,1,Received the wrong item and refund is pending.
+427,429,6,2025-10-25,4,"Works well, slightly expensive."
+428,320,5,2024-10-10,3,Decent  quality for the price.
+429,224,6,2025-07-11,3,"Average experience, nothing special."
+430,21,6,2025-11-12,4,"Nice product, packaging could be better."
+431,43,6,2025-04-20,4,Good quality  but delivery was slow.
+432,7,3,2024-02-20,3,Product is okay but support was slow.
+433,279,12,2025-09-18,1,"Terrible  experience, will not buy again."
+434,193,9,2024-01-23,4,"Nice product, packaging could be better."
+435,425,12,2024-04-02,3,Decent  quality for the price.
+436,310,10,2024-11-15,4,"Nice product, packaging could be better."
+437,483,1,2024-04-17,4,"Works well, slightly expensive."
+438,480,10,2024-07-01,5,"Value for money, very happy."
+439,420,8,2024-02-19,2,Delivery was late and box was damaged.
+440,309,4,2025-02-27,5,Great product and fast delivery.
+441,309,8,2025-06-06,3,"Average experience, nothing special."
+442,33,6,2025-01-13,4,Good quality  but delivery was slow.
+443,153,10,2024-10-05,5,"Value for money, very happy."
+444,412,12,2024-01-07,4,Good quality  but delivery was slow.
+445,30,5,2024-11-28,2,Delivery was late and box was damaged.
+446,254,6,2025-09-06,5,"Value for money, very happy."
+447,157,7,2025-06-11,5,Great product and fast delivery.
+448,16,6,2024-09-28,4,"Nice product, packaging could be better."
+449,306,10,2025-04-07,4,"Works well, slightly expensive."
+450,84,10,2024-07-25,4,"Works well, slightly expensive."
+451,341,2,2025-01-09,5,"Value for money, very happy."
+452,129,7,2025-12-19,5,"Excellent  quality, highly recommended."
+453,274,10,2024-04-02,4,"Nice product, packaging could be better."
+454,102,1,2025-05-18,4,Good quality  but delivery was slow.
+455,1,6,2025-11-13,4,Good quality  but delivery was slow.
+456,143,5,2024-09-03,2,Quality is below expectations.
+457,385,9,2025-08-05,4,"Works well, slightly expensive."
+458,128,12,2025-07-27,4,"Works well, slightly expensive."
+459,187,1,2025-01-08,3,Decent  quality for the price.
+460,409,3,2024-04-11,3,Decent  quality for the price.
+461,157,12,2024-04-24,1,"Terrible  experience, will not buy again."
+462,27,11,2025-02-17,2,Customer support did not respond.
+463,2,2,2024-11-09,1,"Very poor quality, stopped working quickly."
+464,186,9,2025-09-10,2,Customer support did not respond.
+465,1,3,2024-04-20,4,Good quality  but delivery was slow.
+466,16,2,2024-08-17,5,Great product and fast delivery.
+467,203,2,2025-02-25,3,Decent  quality for the price.
+468,21,3,2025-12-05,2,Quality is below expectations.
+469,393,8,2025-11-01,4,"Nice product, packaging could be better."
+470,231,2,2024-10-26,1,"Very poor quality, stopped working quickly."
+471,264,11,2025-12-27,1,Received the wrong item and refund is pending.
+472,472,5,2024-11-24,2,Customer support did not respond.
+473,343,2,2024-03-11,3,Product is okay but support was slow.
+474,428,5,2025-05-22,4,"Works well, slightly expensive."
+475,318,3,2025-09-22,5,"Value for money, very happy."
+476,37,2,2025-08-23,4,"Works well, slightly expensive."
+477,356,11,2025-05-13,1,"Terrible  experience, will not buy again."
+478,95,7,2025-03-23,4,"Works well, slightly expensive."
+479,278,3,2025-06-21,2,Quality is below expectations.
+480,358,3,2025-04-21,4,"Nice product, packaging could be better."
+481,164,2,2025-05-06,4,"Nice product, packaging could be better."
+482,226,6,2025-09-25,3,Product is okay but support was slow.
+483,154,1,2025-12-26,3,"Average experience, nothing special."
+484,275,4,2024-02-09,4,Good quality  but delivery was slow.
+485,368,5,2025-02-08,2,Customer support did not respond.
+486,98,3,2025-01-11,1,Received the wrong item and refund is pending.
+487,5,3,2025-12-03,3,"Average experience, nothing special."
+488,80,1,2025-07-21,3,"Average experience, nothing special."
+489,383,8,2024-08-21,1,"Very poor quality, stopped working quickly."
+490,421,11,2025-01-24,4,Good quality  but delivery was slow.
+491,240,7,2024-04-17,3,Product is okay but support was slow.
+492,276,6,2024-08-11,2,Customer support did not respond.
+493,357,11,2024-12-01,1,"Very poor quality, stopped working quickly."
+494,467,3,2025-10-13,3,Decent  quality for the price.
+495,395,10,2025-04-06,3,"Average experience, nothing special."
+496,244,8,2024-01-17,5,"Excellent  quality, highly recommended."
+497,164,10,2024-08-26,5,"Excellent  quality, highly recommended."
+498,160,12,2024-05-22,1,"Very poor quality, stopped working quickly."
+499,43,5,2024-10-21,2,Customer support did not respond.
+500,240,9,2024-03-04,1,"Very poor quality, stopped working quickly."
+501,343,3,2025-09-05,4,Good quality  but delivery was slow.
+502,300,9,2025-07-02,5,"Value for money, very happy."
+503,1,9,2025-02-21,4,Good quality  but delivery was slow.
+504,47,4,2025-12-26,5,"Value for money, very happy."
+505,140,2,2024-06-25,5,Great product and fast delivery.
+506,140,3,2024-03-03,2,Quality is below expectations.
+507,418,2,2024-05-07,3,"Average experience, nothing special."
+508,304,7,2025-08-10,2,Customer support did not respond.
+509,377,8,2024-12-18,4,"Nice product, packaging could be better."
+510,253,7,2024-03-24,5,"Value for money, very happy."
+511,192,4,2024-12-09,4,Good quality  but delivery was slow.
+512,358,4,2025-03-07,4,Good quality  but delivery was slow.
+513,189,12,2025-12-09,4,Good quality  but delivery was slow.
+514,315,9,2025-01-22,4,"Works well, slightly expensive."
+515,246,10,2024-11-09,3,"Average experience, nothing special."
+516,113,2,2025-08-05,3,Product is okay but support was slow.
+517,249,3,2024-12-21,4,"Works well, slightly expensive."
+518,235,11,2025-09-18,5,Great product and fast delivery.
+519,80,7,2025-01-28,4,"Works well, slightly expensive."
+520,381,3,2024-04-10,3,Decent  quality for the price.
+521,490,4,2025-05-11,5,"Excellent  quality, highly recommended."
+522,252,2,2024-12-25,4,Good quality  but delivery was slow.
+523,102,1,2024-01-11,4,"Works well, slightly expensive."
+524,80,4,2024-12-11,3,Decent  quality for the price.
+525,340,11,2024-12-12,4,"Works well, slightly expensive."
+526,374,6,2024-09-26,2,Customer support did not respond.
+527,65,3,2024-01-18,4,"Works well, slightly expensive."
+528,356,9,2025-01-17,2,Customer support did not respond.
+529,25,1,2024-03-18,4,"Works well, slightly expensive."
+530,52,12,2024-02-02,4,Good quality  but delivery was slow.
+531,289,7,2024-02-16,4,"Nice product, packaging could be better."
+532,206,2,2024-05-27,4,Good quality  but delivery was slow.
+533,406,12,2024-12-20,4,Good quality  but delivery was slow.
+534,429,5,2025-08-20,4,Good quality  but delivery was slow.
+535,58,1,2024-03-19,4,Good quality  but delivery was slow.
+536,375,11,2024-03-28,4,"Nice product, packaging could be better."
+537,253,10,2024-11-09,1,"Terrible  experience, will not buy again."
+538,170,10,2024-01-16,2,Delivery was late and box was damaged.
+539,406,1,2025-11-19,5,"Value for money, very happy."
+540,439,1,2025-04-02,4,Good quality  but delivery was slow.
+541,463,5,2024-01-04,3,"Average experience, nothing special."
+542,220,8,2024-10-04,4,Good quality  but delivery was slow.
+543,30,8,2025-03-11,4,Good quality  but delivery was slow.
+544,348,5,2024-10-14,3,Product is okay but support was slow.
+545,476,8,2025-04-09,4,"Works well, slightly expensive."
+546,326,9,2024-05-27,2,Quality is below expectations.
+547,291,2,2025-10-11,2,Customer support did not respond.
+548,260,10,2025-11-11,4,"Works well, slightly expensive."
+549,174,5,2025-12-27,5,"Value for money, very happy."
+550,480,10,2024-08-03,5,Great product and fast delivery.
+551,92,8,2024-03-13,2,Delivery was late and box was damaged.
+552,436,2,2024-11-27,5,"Excellent  quality, highly recommended."
+553,216,9,2024-12-05,4,Good quality  but delivery was slow.
+554,58,2,2025-05-15,5,Great product and fast delivery.
+555,17,2,2025-10-02,3,Product is okay but support was slow.
+556,378,1,2024-03-27,3,Decent  quality for the price.
+557,75,8,2025-06-20,5,"Value for money, very happy."
+558,64,11,2024-03-09,5,"Excellent  quality, highly recommended."
+559,469,3,2024-02-06,3,"Average experience, nothing special."
+560,170,5,2024-01-17,1,Received the wrong item and refund is pending.
+561,307,8,2025-06-10,2,Delivery was late and box was damaged.
+562,370,4,2024-12-07,4,Good quality  but delivery was slow.
+563,423,3,2024-11-21,3,Product is okay but support was slow.
+564,458,12,2025-01-11,3,Product is okay but support was slow.
+565,472,11,2024-10-15,2,Quality is below expectations.
+566,78,10,2024-05-22,5,Great product and fast delivery.
+567,477,5,2025-01-10,4,"Nice product, packaging could be better."
+568,232,11,2024-01-28,3,Decent  quality for the price.
+569,170,12,2024-12-16,4,"Nice product, packaging could be better."
+570,137,11,2025-03-22,4,Good quality  but delivery was slow.
+571,468,11,2025-01-11,5,"Excellent  quality, highly recommended."
+572,99,8,2025-02-04,5,Great product and fast delivery.
+573,143,9,2024-12-14,5,Great product and fast delivery.
+574,53,3,2024-10-06,3,Product is okay but support was slow.
+575,289,7,2025-03-10,2,Customer support did not respond.
+576,445,4,2024-06-18,4,"Nice product, packaging could be better."
+577,434,2,2025-08-09,5,Great product and fast delivery.
+578,174,12,2025-01-20,5,"Excellent  quality, highly recommended."
+579,374,12,2025-03-04,3,Product is okay but support was slow.
+580,220,2,2025-10-18,4,Good quality  but delivery was slow.
+581,71,12,2024-01-15,3,Decent  quality for the price.
+582,65,3,2024-09-28,4,Good quality  but delivery was slow.
+583,372,3,2024-02-21,5,"Excellent  quality, highly recommended."
+584,215,9,2025-09-22,4,"Nice product, packaging could be better."
+585,168,10,2025-01-19,3,Decent  quality for the price.
+586,445,10,2025-06-18,5,Great product and fast delivery.
+587,493,10,2024-04-08,4,Good quality  but delivery was slow.
+588,23,2,2025-09-20,5,Great product and fast delivery.
+589,225,8,2024-09-16,3,"Average experience, nothing special."
+590,145,9,2025-07-24,3,Product is okay but support was slow.
+591,128,11,2025-02-08,1,Received the wrong item and refund is pending.
+592,227,7,2024-11-08,4,"Nice product, packaging could be better."
+593,360,1,2025-06-23,3,Product is okay but support was slow.
+594,129,7,2025-10-26,4,Good quality  but delivery was slow.
+595,248,3,2025-07-11,3,Product is okay but support was slow.
+596,167,5,2025-03-20,4,"Works well, slightly expensive."
+597,290,10,2025-09-07,5,"Excellent  quality, highly recommended."
+598,474,1,2024-03-14,5,Great product and fast delivery.
+599,441,12,2025-09-05,1,"Terrible  experience, will not buy again."
+600,377,2,2024-11-16,5,"Excellent  quality, highly recommended."
+601,452,1,2025-02-13,2,Quality is below expectations.
+602,489,12,2024-08-03,4,"Works well, slightly expensive."
+603,231,12,2024-05-19,5,"Excellent  quality, highly recommended."
+604,262,10,2024-09-01,3,"Average experience, nothing special."
+605,45,2,2025-10-19,5,"Excellent  quality, highly recommended."
+606,407,9,2024-05-07,3,Decent  quality for the price.
+607,308,12,2025-01-10,3,Decent  quality for the price.
+608,100,6,2025-11-08,5,"Excellent  quality, highly recommended."
+609,25,4,2025-01-26,4,"Works well, slightly expensive."
+610,259,9,2025-04-05,3,Product is okay but support was slow.
+611,445,9,2025-04-22,4,Good quality  but delivery was slow.
+612,128,8,2025-12-26,4,"Works well, slightly expensive."
+613,173,3,2025-04-04,4,"Nice product, packaging could be better."
+614,422,10,2024-05-09,2,Customer support did not respond.
+615,358,6,2024-11-13,4,Good quality  but delivery was slow.
+616,399,5,2025-08-11,5,"Value for money, very happy."
+617,22,6,2024-11-12,5,"Value for money, very happy."
+618,417,11,2025-07-02,5,Great product and fast delivery.
+619,173,12,2024-10-23,4,"Nice product, packaging could be better."
+620,6,2,2024-07-24,2,Customer support did not respond.
+621,417,11,2024-05-22,5,"Excellent  quality, highly recommended."
+622,317,5,2025-01-16,3,"Average experience, nothing special."
+623,446,7,2025-05-19,4,"Nice product, packaging could be better."
+624,352,12,2024-08-07,5,Great product and fast delivery.
+625,98,10,2025-06-08,4,"Works well, slightly expensive."
+626,95,11,2025-11-20,2,Quality is below expectations.
+627,180,2,2025-07-26,1,Received the wrong item and refund is pending.
+628,159,1,2024-12-18,4,"Nice product, packaging could be better."
+629,375,2,2025-10-15,4,Good quality  but delivery was slow.
+630,299,9,2025-01-09,5,Great product and fast delivery.
+631,72,6,2025-05-14,4,Good quality  but delivery was slow.
+632,277,11,2024-10-10,2,Delivery was late and box was damaged.
+633,77,9,2025-10-25,5,"Excellent  quality, highly recommended."
+634,390,5,2024-05-16,4,Good quality  but delivery was slow.
+635,229,1,2025-12-19,4,Good quality  but delivery was slow.
+636,341,1,2025-09-01,4,Good quality  but delivery was slow.
+637,469,6,2025-08-07,4,Good quality  but delivery was slow.
+638,184,1,2024-12-25,5,"Value for money, very happy."
+639,137,11,2024-05-20,5,Great product and fast delivery.
+640,417,8,2025-03-27,5,Great product and fast delivery.
+641,350,3,2024-02-28,3,Product is okay but support was slow.
+642,393,12,2025-02-10,1,Received the wrong item and refund is pending.
+643,347,7,2024-02-04,2,Quality is below expectations.
+644,360,10,2025-07-13,2,Delivery was late and box was damaged.
+645,232,11,2024-12-17,5,Great product and fast delivery.
+646,279,12,2024-07-05,5,Great product and fast delivery.
+647,410,11,2024-12-19,3,Product is okay but support was slow.
+648,94,6,2025-06-10,2,Quality is below expectations.
+649,18,4,2025-04-23,3,Decent  quality for the price.
+650,3,10,2025-02-17,3,Decent  quality for the price.
+651,127,11,2025-11-14,5,"Value for money, very happy."
+652,441,11,2024-04-22,3,Product is okay but support was slow.
+653,488,10,2025-02-25,2,Customer support did not respond.
+654,345,1,2025-08-16,5,"Value for money, very happy."
+655,64,4,2024-10-01,1,"Very poor quality, stopped working quickly."
+656,261,8,2025-02-23,4,Good quality  but delivery was slow.
+657,160,1,2025-07-07,5,Great product and fast delivery.
+658,38,8,2024-06-28,5,"Excellent  quality, highly recommended."
+659,66,3,2024-12-04,4,"Nice product, packaging could be better."
+660,193,12,2024-02-27,2,Customer support did not respond.
+661,279,1,2024-01-04,5,"Value for money, very happy."
+662,451,5,2024-07-23,3,Product is okay but support was slow.
+663,182,1,2024-02-14,3,Product is okay but support was slow.
+664,235,8,2024-05-09,1,"Very poor quality, stopped working quickly."
+665,31,3,2024-05-12,5,Great product and fast delivery.
+666,90,12,2024-08-17,5,Great product and fast delivery.
+667,201,2,2024-02-17,4,Good quality  but delivery was slow.
+668,289,9,2025-02-16,5,"Excellent  quality, highly recommended."
+669,38,9,2024-08-21,5,"Excellent  quality, highly recommended."
+670,356,6,2024-09-11,4,"Works well, slightly expensive."
+671,497,10,2025-02-22,3,"Average experience, nothing special."
+672,363,7,2024-07-02,3,Product is okay but support was slow.
+673,65,10,2024-04-14,5,"Value for money, very happy."
+674,436,4,2024-01-26,4,"Nice product, packaging could be better."
+675,357,5,2025-12-21,4,"Nice product, packaging could be better."
+676,494,11,2025-11-03,5,Great product and fast delivery.
+677,285,8,2024-03-28,4,Good quality  but delivery was slow.
+678,187,2,2025-09-19,5,Great product and fast delivery.
+679,313,3,2024-07-28,3,Decent  quality for the price.
+680,70,5,2025-03-17,2,Customer support did not respond.
+681,231,9,2024-06-26,4,"Nice product, packaging could be better."
+682,12,10,2024-08-06,4,Good quality  but delivery was slow.
+683,62,11,2024-02-28,4,"Nice product, packaging could be better."
+684,101,5,2025-11-15,5,"Value for money, very happy."
+685,56,10,2024-02-28,4,Good quality  but delivery was slow.
+686,47,8,2025-08-17,3,Product is okay but support was slow.
+687,157,2,2025-09-08,1,"Very poor quality, stopped working quickly."
+688,203,1,2025-12-04,1,Received the wrong item and refund is pending.
+689,493,9,2025-01-07,4,"Nice product, packaging could be better."
+690,481,9,2025-10-12,5,Great product and fast delivery.
+691,471,7,2025-12-14,4,"Works well, slightly expensive."
+692,384,5,2024-09-22,3,"Average experience, nothing special."
+693,483,3,2024-02-24,4,Good quality  but delivery was slow.
+694,384,8,2024-11-02,4,Good quality  but delivery was slow.
+695,469,7,2025-01-27,3,Product is okay but support was slow.
+696,108,7,2025-05-17,4,"Works well, slightly expensive."
+697,33,1,2025-10-09,1,"Terrible  experience, will not buy again."
+698,318,1,2025-04-12,4,"Nice product, packaging could be better."
+699,379,7,2025-02-12,3,Product is okay but support was slow.
+700,183,12,2025-02-28,2,Delivery was late and box was damaged.
+701,298,2,2025-04-22,4,"Works well, slightly expensive."
+702,129,6,2024-01-22,4,"Nice product, packaging could be better."
+703,307,7,2024-08-07,1,"Very poor quality, stopped working quickly."
+704,454,8,2025-02-13,1,"Terrible  experience, will not buy again."
+705,76,9,2025-04-10,2,Quality is below expectations.
+706,392,12,2024-12-23,3,Decent  quality for the price.
+707,424,5,2025-11-23,2,Customer support did not respond.
+708,72,12,2025-06-20,5,"Value for money, very happy."
+709,192,9,2024-08-16,4,Good quality  but delivery was slow.
+710,389,1,2025-05-03,3,Product is okay but support was slow.
+711,357,9,2025-09-03,2,Customer support did not respond.
+712,189,11,2025-03-27,5,Great product and fast delivery.
+713,142,6,2024-02-17,3,Decent  quality for the price.
+714,57,5,2025-11-03,3,Decent  quality for the price.
+715,498,12,2025-04-23,1,Received the wrong item and refund is pending.
+716,382,12,2025-02-24,5,"Excellent  quality, highly recommended."
+717,54,4,2024-04-14,5,"Value for money, very happy."
+718,261,10,2024-05-04,5,"Value for money, very happy."
+719,166,12,2025-04-25,3,Product is okay but support was slow.
+720,116,6,2025-05-20,5,Great product and fast delivery.
+721,374,10,2025-11-09,2,Delivery was late and box was damaged.
+722,435,7,2025-06-01,4,"Nice product, packaging could be better."
+723,500,10,2025-07-06,4,Good quality  but delivery was slow.
+724,67,6,2025-05-16,1,"Very poor quality, stopped working quickly."
+725,211,10,2025-01-03,2,Delivery was late and box was damaged.
+726,362,7,2025-09-04,5,Great product and fast delivery.
+727,70,4,2024-06-16,3,"Average experience, nothing special."
+728,498,1,2024-08-16,3,"Average experience, nothing special."
+729,46,4,2024-02-19,4,Good quality  but delivery was slow.
+730,251,11,2024-10-08,2,Quality is below expectations.
+731,92,8,2025-02-18,3,Decent  quality for the price.
+732,20,3,2024-08-05,4,"Works well, slightly expensive."
+733,40,7,2025-12-21,3,Product is okay but support was slow.
+734,210,9,2024-03-20,4,Good quality  but delivery was slow.
+735,325,2,2025-12-09,2,Customer support did not respond.
+736,350,9,2025-09-04,4,"Nice product, packaging could be better."
+737,7,4,2024-12-15,2,Quality is below expectations.
+738,348,9,2024-10-03,5,Great product and fast delivery.
+739,126,9,2024-10-26,3,Product is okay but support was slow.
+740,250,2,2024-12-09,4,"Works well, slightly expensive."
+741,181,7,2025-06-12,4,"Nice product, packaging could be better."
+742,419,12,2025-04-23,3,Decent  quality for the price.
+743,201,1,2025-12-25,3,"Average experience, nothing special."
+744,266,10,2024-04-14,2,Customer support did not respond.
+745,117,12,2024-05-08,2,Delivery was late and box was damaged.
+746,324,3,2024-12-11,4,Good quality  but delivery was slow.
+747,418,2,2024-12-20,3,"Average experience, nothing special."
+748,24,7,2025-01-03,4,"Nice product, packaging could be better."
+749,187,12,2025-02-28,2,Quality is below expectations.
+750,482,1,2024-06-25,5,"Value for money, very happy."
+751,378,3,2024-01-04,1,"Very poor quality, stopped working quickly."
+752,452,12,2024-12-26,5,Great product and fast delivery.
+753,368,5,2024-04-17,4,Good quality  but delivery was slow.
+754,144,6,2025-04-20,4,"Works well, slightly expensive."
+755,274,12,2024-09-18,4,"Nice product, packaging could be better."
+756,93,5,2025-10-26,4,Good quality  but delivery was slow.
+757,321,2,2025-10-27,5,"Excellent  quality, highly recommended."
+758,369,4,2024-04-24,4,"Works well, slightly expensive."
+759,233,11,2025-01-28,4,"Works well, slightly expensive."
+760,369,6,2024-06-21,5,"Value for money, very happy."
+761,159,9,2024-11-18,5,"Excellent  quality, highly recommended."
+762,440,2,2024-09-28,4,Good quality  but delivery was slow.
+763,229,2,2024-01-24,1,"Terrible  experience, will not buy again."
+764,114,4,2024-07-02,3,Decent  quality for the price.
+765,179,12,2025-12-21,5,Great product and fast delivery.
+766,105,11,2024-02-19,3,"Average experience, nothing special."
+767,341,8,2025-02-07,2,Delivery was late and box was damaged.
+768,126,2,2024-04-25,4,"Works well, slightly expensive."
+769,215,10,2025-03-14,4,Good quality  but delivery was slow.
+770,71,2,2024-05-25,5,"Value for money, very happy."
+771,365,2,2025-08-24,5,"Value for money, very happy."
+772,139,10,2025-03-06,2,Quality is below expectations.
+773,308,8,2024-05-20,5,"Excellent  quality, highly recommended."
+774,163,6,2025-11-08,4,Good quality  but delivery was slow.
+775,56,6,2024-01-08,1,"Very poor quality, stopped working quickly."
+776,21,12,2025-07-19,1,"Terrible  experience, will not buy again."
+777,58,2,2025-10-26,4,Good quality  but delivery was slow.
+778,406,11,2024-03-22,3,Product is okay but support was slow.
+779,173,12,2025-02-12,1,Received the wrong item and refund is pending.
+780,193,4,2024-05-27,5,"Value for money, very happy."
+781,223,6,2025-02-27,4,"Works well, slightly expensive."
+782,48,3,2025-08-23,1,"Terrible  experience, will not buy again."
+783,384,1,2024-02-05,1,Received the wrong item and refund is pending.
+784,315,8,2025-01-17,4,"Works well, slightly expensive."
+785,235,4,2024-07-15,5,Great product and fast delivery.
+786,316,9,2025-05-15,3,Product is okay but support was slow.
+787,498,8,2025-07-07,4,Good quality  but delivery was slow.
+788,377,9,2025-06-07,1,"Very poor quality, stopped working quickly."
+789,76,7,2025-12-22,4,"Works well, slightly expensive."
+790,87,1,2024-03-03,3,Product is okay but support was slow.
+791,183,10,2024-04-16,5,"Value for money, very happy."
+792,370,3,2025-03-23,4,"Nice product, packaging could be better."
+793,59,5,2024-01-05,1,"Very poor quality, stopped working quickly."
+794,268,10,2024-03-27,4,"Nice product, packaging could be better."
+795,132,3,2024-02-10,2,Quality is below expectations.
+796,73,10,2024-12-04,5,"Excellent  quality, highly recommended."
+797,488,12,2024-01-25,5,Great product and fast delivery.
+798,7,1,2025-12-08,3,"Average experience, nothing special."
+799,280,11,2025-03-09,3,Product is okay but support was slow.
+800,174,2,2024-09-15,1,Received the wrong item and refund is pending.
+801,276,8,2024-04-09,4,"Works well, slightly expensive."
+802,184,8,2024-11-25,1,"Very poor quality, stopped working quickly."
+803,333,5,2025-08-02,5,"Value for money, very happy."
+804,266,12,2024-10-07,4,"Works well, slightly expensive."
+805,45,6,2024-12-06,2,Customer support did not respond.
+806,94,4,2024-02-02,5,"Excellent  quality, highly recommended."
+807,365,2,2025-02-21,4,"Nice product, packaging could be better."
+808,198,1,2024-06-15,3,"Average experience, nothing special."
+809,486,2,2024-09-25,4,"Works well, slightly expensive."
+810,249,11,2024-04-06,5,"Excellent  quality, highly recommended."
+811,456,10,2024-01-28,4,Good quality  but delivery was slow.
+812,353,4,2024-10-20,5,"Value for money, very happy."
+813,453,6,2024-05-08,5,"Excellent  quality, highly recommended."
+814,371,8,2024-06-02,3,"Average experience, nothing special."
+815,275,6,2025-05-21,4,"Nice product, packaging could be better."
+816,105,4,2024-11-28,1,"Very poor quality, stopped working quickly."
+817,177,10,2024-10-15,4,"Works well, slightly expensive."
+818,70,4,2024-11-25,5,Great product and fast delivery.
+819,270,2,2024-04-11,1,"Very poor quality, stopped working quickly."
+820,223,3,2024-12-14,5,Great product and fast delivery.
+821,81,2,2024-12-17,2,Customer support did not respond.
+822,377,5,2025-01-08,4,"Nice product, packaging could be better."
+823,56,3,2024-09-23,2,Quality is below expectations.
+824,492,7,2024-12-06,5,Great product and fast delivery.
+825,214,12,2024-11-22,5,"Value for money, very happy."
+826,425,9,2025-06-17,2,Quality is below expectations.
+827,241,8,2024-01-28,4,"Works well, slightly expensive."
+828,349,10,2024-12-21,5,"Value for money, very happy."
+829,6,8,2025-12-12,5,Great product and fast delivery.
+830,198,10,2025-05-05,3,Decent  quality for the price.
+831,339,12,2024-12-20,3,"Average experience, nothing special."
+832,336,3,2024-08-01,3,"Average experience, nothing special."
+833,485,7,2025-06-11,3,Decent  quality for the price.
+834,278,3,2025-03-16,1,Received the wrong item and refund is pending.
+835,398,8,2024-01-12,4,"Works well, slightly expensive."
+836,370,4,2025-04-10,5,"Value for money, very happy."
+837,263,7,2025-07-16,4,"Works well, slightly expensive."
+838,95,6,2025-03-10,3,"Average experience, nothing special."
+839,410,8,2024-12-07,3,Product is okay but support was slow.
+840,389,5,2024-08-19,5,"Value for money, very happy."
+841,404,2,2024-07-14,4,"Works well, slightly expensive."
+842,441,9,2025-02-04,5,"Excellent  quality, highly recommended."
+843,122,8,2025-08-10,5,"Value for money, very happy."
+844,384,3,2024-05-20,4,"Nice product, packaging could be better."
+845,103,9,2025-02-25,4,Good quality  but delivery was slow.
+846,204,11,2025-09-19,4,Good quality  but delivery was slow.
+847,380,1,2024-12-01,1,"Very poor quality, stopped working quickly."
+848,491,10,2024-12-21,2,Quality is below expectations.
+849,107,4,2024-02-15,4,Good quality  but delivery was slow.
+850,407,10,2025-07-21,5,"Value for money, very happy."
+851,251,12,2025-01-07,2,Delivery was late and box was damaged.
+852,82,2,2024-02-07,5,"Value for money, very happy."
+853,456,1,2025-09-26,5,"Value for money, very happy."
+854,21,1,2025-01-13,3,"Average experience, nothing special."
+855,188,2,2024-12-08,4,"Works well, slightly expensive."
+856,424,10,2024-10-23,4,Good quality  but delivery was slow.
+857,394,4,2024-02-10,2,Delivery was late and box was damaged.
+858,294,10,2025-09-04,2,Customer support did not respond.
+859,84,5,2024-02-28,4,"Nice product, packaging could be better."
+860,364,10,2025-09-10,3,Product is okay but support was slow.
+861,151,6,2025-05-19,4,"Works well, slightly expensive."
+862,462,4,2025-11-09,1,Received the wrong item and refund is pending.
+863,327,6,2025-04-10,3,Product is okay but support was slow.
+864,190,7,2025-08-05,4,"Nice product, packaging could be better."
+865,79,10,2025-01-28,3,"Average experience, nothing special."
+866,332,7,2024-10-05,2,Delivery was late and box was damaged.
+867,233,12,2024-03-07,5,Great product and fast delivery.
+868,391,6,2024-12-18,4,"Nice product, packaging could be better."
+869,396,8,2024-03-04,3,Decent  quality for the price.
+870,158,10,2024-08-15,5,"Value for money, very happy."
+871,211,10,2024-12-22,2,Delivery was late and box was damaged.
+872,148,3,2024-09-24,4,"Nice product, packaging could be better."
+873,116,8,2025-09-22,3,Product is okay but support was slow.
+874,244,8,2025-12-05,5,Great product and fast delivery.
+875,359,9,2024-05-21,2,Customer support did not respond.
+876,287,8,2024-01-13,4,"Nice product, packaging could be better."
+877,252,8,2025-11-03,3,Product is okay but support was slow.
+878,479,8,2025-01-24,2,Quality is below expectations.
+879,316,10,2025-04-11,5,Great product and fast delivery.
+880,406,3,2024-11-05,1,Received the wrong item and refund is pending.
+881,124,7,2025-10-18,4,"Works well, slightly expensive."
+882,84,9,2025-05-23,5,Great product and fast delivery.
+883,163,5,2025-11-28,5,"Excellent  quality, highly recommended."
+884,250,6,2025-10-12,5,"Value for money, very happy."
+885,294,11,2024-01-12,3,Product is okay but support was slow.
+886,464,6,2025-04-05,1,"Terrible  experience, will not buy again."
+887,498,7,2025-02-01,4,"Works well, slightly expensive."
+888,142,11,2025-03-14,3,Product is okay but support was slow.
+889,299,4,2025-04-25,5,Great product and fast delivery.
+890,355,9,2025-10-23,4,"Nice product, packaging could be better."
+891,400,4,2025-11-04,4,"Nice product, packaging could be better."
+892,62,12,2025-05-28,4,"Nice product, packaging could be better."
+893,428,3,2025-07-13,5,"Excellent  quality, highly recommended."
+894,173,12,2024-10-25,4,"Works well, slightly expensive."
+895,366,7,2025-06-16,4,"Works well, slightly expensive."
+896,28,10,2024-09-28,5,Great product and fast delivery.
+897,196,7,2024-06-06,5,"Excellent  quality, highly recommended."
+898,13,3,2024-09-28,4,Good quality  but delivery was slow.
+899,310,1,2024-01-03,4,"Nice product, packaging could be better."
+900,40,7,2024-03-10,3,Product is okay but support was slow.
+901,409,1,2024-03-05,1,"Very poor quality, stopped working quickly."
+902,83,5,2024-11-08,3,"Average experience, nothing special."
+903,457,10,2025-12-22,3,"Average experience, nothing special."
+904,276,1,2024-11-02,3,"Average experience, nothing special."
+905,291,10,2024-09-10,4,"Nice product, packaging could be better."
+906,462,6,2025-04-09,3,"Average experience, nothing special."
+907,1,11,2024-12-15,2,Quality is below expectations.
+908,237,12,2024-12-27,5,"Value for money, very happy."
+909,487,10,2024-06-27,5,Great product and fast delivery.
+910,308,12,2025-07-21,5,"Excellent  quality, highly recommended."
+911,191,9,2025-06-17,3,Decent  quality for the price.
+912,191,9,2024-11-25,2,Customer support did not respond.
+913,334,11,2024-12-06,1,Received the wrong item and refund is pending.
+914,260,2,2024-03-14,5,"Value for money, very happy."
+915,20,7,2025-12-07,4,Good quality  but delivery was slow.
+916,276,6,2024-04-05,3,Decent  quality for the price.
+917,321,3,2025-05-15,4,Good quality  but delivery was slow.
+918,447,1,2024-02-07,4,"Works well, slightly expensive."
+919,77,9,2025-07-26,3,"Average experience, nothing special."
+920,486,10,2025-01-21,4,"Works well, slightly expensive."
+921,81,1,2025-12-05,3,Decent  quality for the price.
+922,254,8,2025-08-18,2,Quality is below expectations.
+923,318,3,2025-06-13,3,Decent  quality for the price.
+924,327,9,2025-10-07,5,"Excellent  quality, highly recommended."
+925,147,11,2024-08-23,2,Customer support did not respond.
+926,440,7,2024-08-08,5,Great product and fast delivery.
+927,306,10,2025-06-10,4,Good quality  but delivery was slow.
+928,189,4,2025-05-05,2,Delivery was late and box was damaged.
+929,428,7,2025-02-25,1,"Very poor quality, stopped working quickly."
+930,224,4,2025-05-24,4,Good quality  but delivery was slow.
+931,347,11,2025-04-19,5,"Value for money, very happy."
+932,229,9,2025-12-18,4,Good quality  but delivery was slow.
+933,19,6,2025-09-28,2,Customer support did not respond.
+934,485,3,2025-07-23,5,"Value for money, very happy."
+935,138,9,2024-06-11,5,"Excellent  quality, highly recommended."
+936,202,12,2024-11-21,4,"Nice product, packaging could be better."
+937,498,11,2024-11-11,1,"Very poor quality, stopped working quickly."
+938,180,8,2024-01-20,4,"Nice product, packaging could be better."
+939,405,6,2024-03-08,3,Product is okay but support was slow.
+940,461,11,2024-01-10,4,"Nice product, packaging could be better."
+941,206,5,2025-03-10,1,"Terrible  experience, will not buy again."
+942,432,10,2025-05-05,5,Great product and fast delivery.
+943,116,9,2025-08-18,1,Received the wrong item and refund is pending.
+944,410,5,2025-07-10,5,"Value for money, very happy."
+945,7,12,2025-12-05,5,"Excellent  quality, highly recommended."
+946,85,5,2025-03-26,4,Good quality  but delivery was slow.
+947,212,3,2024-04-20,2,Quality is below expectations.
+948,44,2,2025-09-27,4,Good quality  but delivery was slow.
+949,372,5,2024-01-22,3,"Average experience, nothing special."
+950,306,5,2025-09-27,4,Good quality  but delivery was slow.
+951,37,3,2024-11-04,4,Good quality  but delivery was slow.
+952,436,7,2024-11-06,5,"Value for money, very happy."
+953,179,6,2025-03-28,1,"Terrible  experience, will not buy again."
+954,336,1,2024-07-21,4,"Works well, slightly expensive."
+955,5,12,2025-10-26,4,Good quality  but delivery was slow.
+956,314,3,2024-01-28,5,Great product and fast delivery.
+957,337,3,2024-08-21,4,"Works well, slightly expensive."
+958,356,6,2024-04-09,4,"Nice product, packaging could be better."
+959,226,9,2024-04-19,4,"Nice product, packaging could be better."
+960,66,11,2025-01-05,3,Decent  quality for the price.
+961,440,3,2024-07-14,5,"Value for money, very happy."
+962,359,6,2024-07-01,5,Great product and fast delivery.
+963,316,5,2024-01-21,1,"Terrible  experience, will not buy again."
+964,44,7,2024-11-09,3,"Average experience, nothing special."
+965,433,4,2025-10-26,3,Decent  quality for the price.
+966,158,1,2024-05-01,2,Delivery was late and box was damaged.
+967,241,11,2024-06-20,5,"Excellent  quality, highly recommended."
+968,24,3,2025-01-23,4,"Nice product, packaging could be better."
+969,417,12,2025-10-18,3,Decent  quality for the price.
+970,475,6,2025-02-19,4,Good quality  but delivery was slow.
+971,420,7,2024-10-03,1,Received the wrong item and refund is pending.
+972,221,8,2024-07-05,4,Good quality  but delivery was slow.
+973,284,3,2025-01-07,4,"Works well, slightly expensive."
+974,397,1,2024-11-02,3,Product is okay but support was slow.
+975,147,1,2024-03-21,4,"Works well, slightly expensive."
+976,25,7,2024-02-14,2,Delivery was late and box was damaged.
+977,130,5,2024-03-15,5,Great product and fast delivery.
+978,479,6,2025-06-26,5,"Value for money, very happy."
+979,260,3,2025-11-09,4,"Nice product, packaging could be better."
+980,72,5,2025-02-11,1,"Terrible  experience, will not buy again."
+981,252,10,2025-07-14,4,Good quality  but delivery was slow.
+982,173,11,2025-01-16,5,"Excellent  quality, highly recommended."
+983,119,7,2024-07-11,4,Good quality  but delivery was slow.
+984,109,10,2024-08-20,2,Customer support did not respond.
+985,215,3,2025-09-25,5,"Value for money, very happy."
+986,71,9,2025-03-18,5,"Value for money, very happy."
+987,89,9,2024-03-04,5,"Excellent  quality, highly recommended."
+988,346,10,2025-11-20,1,"Terrible  experience, will not buy again."
+989,71,4,2024-05-12,5,"Value for money, very happy."
+990,99,4,2025-01-28,3,Product is okay but support was slow.
+991,357,5,2025-07-21,4,"Nice product, packaging could be better."
+992,380,10,2025-06-04,4,"Nice product, packaging could be better."
+993,117,11,2025-01-28,5,Great product and fast delivery.
+994,476,8,2024-03-01,2,Quality is below expectations.
+995,129,8,2025-02-07,3,"Average experience, nothing special."
+996,486,12,2024-05-10,3,"Average experience, nothing special."
+997,163,7,2025-07-13,3,Product is okay but support was slow.
+998,492,2,2025-02-12,1,"Terrible  experience, will not buy again."
+999,116,12,2024-12-07,4,"Nice product, packaging could be better."
+1000,34,7,2024-04-25,5,Great product and fast delivery.
+1001,26,11,2025-01-11,2,Delivery was late and box was damaged.
+1002,143,3,2025-04-21,1,"Terrible  experience, will not buy again."
+1003,208,4,2025-03-25,5,Great product and fast delivery.
+1004,15,2,2024-05-06,4,"Nice product, packaging could be better."
+1005,467,9,2025-09-28,4,"Nice product, packaging could be better."
+1006,191,10,2025-10-23,4,"Works well, slightly expensive."
+1007,425,5,2024-04-09,4,"Nice product, packaging could be better."
+1008,206,2,2025-01-06,1,Received the wrong item and refund is pending.
+1009,468,5,2025-01-18,5,Great product and fast delivery.
+1010,494,12,2024-05-02,4,"Nice product, packaging could be better."
+1011,450,12,2025-08-07,4,Good quality  but delivery was slow.
+1012,412,3,2025-12-14,2,Customer support did not respond.
+1013,266,4,2025-01-13,3,"Average experience, nothing special."
+1014,387,4,2025-11-14,2,Customer support did not respond.
+1015,295,3,2025-02-20,2,Delivery was late and box was damaged.
+1016,20,7,2025-12-21,1,"Very poor quality, stopped working quickly."
+1017,118,1,2024-07-09,2,Quality is below expectations.
+1018,468,9,2024-07-19,3,Product is okay but support was slow.
+1019,333,11,2025-12-03,3,Product is okay but support was slow.
+1020,388,9,2024-03-25,4,"Works well, slightly expensive."
+1021,282,9,2024-01-27,1,"Very poor quality, stopped working quickly."
+1022,322,1,2024-09-07,3,Decent  quality for the price.
+1023,419,4,2025-04-16,5,"Value for money, very happy."
+1024,301,7,2025-10-06,3,"Average experience, nothing special."
+1025,476,6,2024-02-21,4,"Nice product, packaging could be better."
+1026,330,5,2025-05-11,1,"Terrible  experience, will not buy again."
+1027,231,1,2024-09-25,5,"Excellent  quality, highly recommended."
+1028,433,10,2025-11-10,4,"Works well, slightly expensive."
+1029,37,7,2025-07-10,5,"Value for money, very happy."
+1030,144,5,2024-05-27,1,Received the wrong item and refund is pending.
+1031,93,6,2025-03-22,1,Received the wrong item and refund is pending.
+1032,378,9,2025-01-02,4,"Works well, slightly expensive."
+1033,320,3,2025-03-23,3,Decent  quality for the price.
+1034,423,1,2024-08-03,5,Great product and fast delivery.
+1035,132,3,2024-01-18,5,Great product and fast delivery.
+1036,428,3,2024-09-01,2,Quality is below expectations.
+1037,498,9,2025-03-23,3,Product is okay but support was slow.
+1038,406,11,2024-02-27,2,Customer support did not respond.
+1039,333,5,2024-02-21,5,Great product and fast delivery.
+1040,98,12,2025-07-21,5,"Excellent  quality, highly recommended."
+1041,31,5,2025-05-10,4,"Nice product, packaging could be better."
+1042,310,4,2024-04-13,5,Great product and fast delivery.
+1043,314,9,2025-03-16,5,"Value for money, very happy."
+1044,457,2,2025-10-26,5,"Excellent  quality, highly recommended."
+1045,417,9,2025-06-19,5,"Value for money, very happy."
+1046,206,7,2025-04-05,1,Received the wrong item and refund is pending.
+1047,185,4,2024-03-14,4,"Works well, slightly expensive."
+1048,419,12,2025-02-09,5,"Excellent  quality, highly recommended."
+1049,4,1,2025-02-12,5,"Value for money, very happy."
+1050,103,8,2024-08-06,4,"Nice product, packaging could be better."
+1051,435,8,2025-01-23,4,Good quality  but delivery was slow.
+1052,497,9,2025-03-10,5,"Excellent  quality, highly recommended."
+1053,333,4,2025-01-06,3,Decent  quality for the price.
+1054,309,1,2025-06-27,5,Great product and fast delivery.
+1055,250,4,2025-08-09,4,"Nice product, packaging could be better."
+1056,124,5,2024-06-12,4,Good quality  but delivery was slow.
+1057,159,7,2024-12-14,3,Product is okay but support was slow.
+1058,251,4,2025-09-21,3,Product is okay but support was slow.
+1059,80,9,2024-10-03,3,Product is okay but support was slow.
+1060,298,7,2025-11-21,4,"Nice product, packaging could be better."
+1061,64,6,2025-09-07,4,Good quality  but delivery was slow.
+1062,225,12,2025-07-11,4,"Nice product, packaging could be better."
+1063,235,8,2025-05-18,5,"Excellent  quality, highly recommended."
+1064,408,1,2024-05-25,5,"Excellent  quality, highly recommended."
+1065,71,7,2025-12-05,3,Product is okay but support was slow.
+1066,175,8,2024-11-05,3,"Average experience, nothing special."
+1067,323,1,2024-11-03,3,"Average experience, nothing special."
+1068,476,1,2025-03-27,4,"Nice product, packaging could be better."
+1069,449,8,2025-10-10,4,"Nice product, packaging could be better."
+1070,338,8,2025-11-06,5,"Value for money, very happy."
+1071,422,1,2025-01-04,5,"Value for money, very happy."
+1072,248,4,2025-07-22,5,"Value for money, very happy."
+1073,90,2,2024-09-24,5,Great product and fast delivery.
+1074,500,8,2024-10-17,4,"Nice product, packaging could be better."
+1075,295,5,2025-08-18,4,"Works well, slightly expensive."
+1076,66,9,2024-08-15,5,"Value for money, very happy."
+1077,241,9,2025-09-16,2,Customer support did not respond.
+1078,485,10,2024-08-01,4,"Works well, slightly expensive."
+1079,177,2,2024-07-15,1,"Terrible  experience, will not buy again."
+1080,53,12,2025-10-15,4,Good quality  but delivery was slow.
+1081,127,8,2024-01-22,4,Good quality  but delivery was slow.
+1082,362,8,2024-11-12,2,Delivery was late and box was damaged.
+1083,264,5,2025-09-05,5,Great product and fast delivery.
+1084,33,1,2025-11-23,5,"Excellent  quality, highly recommended."
+1085,358,9,2024-04-20,4,"Works well, slightly expensive."
+1086,495,11,2025-07-28,4,"Works well, slightly expensive."
+1087,56,6,2025-06-15,5,"Value for money, very happy."
+1088,266,1,2025-07-15,4,"Nice product, packaging could be better."
+1089,357,12,2025-05-25,2,Delivery was late and box was damaged.
+1090,500,7,2024-09-17,2,Customer support did not respond.
+1091,252,8,2024-01-22,2,Customer support did not respond.
+1092,106,8,2025-03-04,2,Customer support did not respond.
+1093,152,8,2025-06-15,4,"Works well, slightly expensive."
+1094,270,9,2025-06-18,4,"Nice product, packaging could be better."
+1095,212,4,2024-03-20,5,"Value for money, very happy."
+1096,323,7,2025-10-03,4,Good quality  but delivery was slow.
+1097,249,11,2025-03-11,2,Delivery was late and box was damaged.
+1098,425,9,2024-04-01,5,Great product and fast delivery.
+1099,208,11,2024-10-05,5,"Value for money, very happy."
+1100,54,12,2025-09-22,5,Great product and fast delivery.
+1101,460,12,2025-04-22,3,"Average experience, nothing special."
+1102,174,12,2024-02-01,5,"Value for money, very happy."
+1103,465,10,2024-10-20,5,"Excellent  quality, highly recommended."
+1104,436,12,2025-08-17,5,Great product and fast delivery.
+1105,135,9,2024-03-02,2,Customer support did not respond.
+1106,241,5,2024-05-16,4,Good quality  but delivery was slow.
+1107,304,9,2024-12-23,2,Customer support did not respond.
+1108,303,8,2025-07-16,4,"Works well, slightly expensive."
+1109,254,3,2025-02-16,4,Good quality  but delivery was slow.
+1110,328,12,2024-05-15,3,Product is okay but support was slow.
+1111,375,12,2025-10-14,2,Delivery was late and box was damaged.
+1112,52,1,2025-02-27,5,Great product and fast delivery.
+1113,487,2,2024-08-22,5,"Excellent  quality, highly recommended."
+1114,73,5,2025-01-12,4,Good quality  but delivery was slow.
+1115,108,1,2025-05-05,3,"Average experience, nothing special."
+1116,55,7,2024-03-28,4,"Works well, slightly expensive."
+1117,419,9,2025-06-19,5,"Value for money, very happy."
+1118,385,8,2025-02-12,5,"Excellent  quality, highly recommended."
+1119,365,3,2024-09-09,2,Quality is below expectations.
+1120,86,12,2025-11-27,4,Good quality  but delivery was slow.
+1121,26,2,2024-03-16,4,Good quality  but delivery was slow.
+1122,430,2,2024-12-17,5,"Excellent  quality, highly recommended."
+1123,111,4,2024-01-19,4,"Nice product, packaging could be better."
+1124,240,11,2025-11-11,5,"Excellent  quality, highly recommended."
+1125,499,11,2025-09-14,4,"Nice product, packaging could be better."
+1126,336,5,2024-06-07,4,"Nice product, packaging could be better."
+1127,113,8,2024-01-02,4,"Nice product, packaging could be better."
+1128,53,3,2024-09-18,4,"Nice product, packaging could be better."
+1129,129,4,2024-07-25,4,"Works well, slightly expensive."
+1130,363,5,2025-09-23,4,"Works well, slightly expensive."
+1131,126,11,2025-03-27,2,Customer support did not respond.
+1132,213,7,2024-03-17,4,"Nice product, packaging could be better."
+1133,50,1,2024-09-14,5,"Value for money, very happy."
+1134,76,10,2024-04-12,5,"Value for money, very happy."
+1135,138,8,2024-01-11,1,"Terrible  experience, will not buy again."
+1136,122,3,2025-02-28,3,Decent  quality for the price.
+1137,257,9,2025-08-17,4,Good quality  but delivery was slow.
+1138,465,3,2025-01-27,5,"Excellent  quality, highly recommended."
+1139,129,1,2025-08-24,4,Good quality  but delivery was slow.
+1140,239,4,2024-03-04,4,"Works well, slightly expensive."
+1141,344,6,2025-10-23,5,"Value for money, very happy."
+1142,197,4,2025-06-08,1,Received the wrong item and refund is pending.
+1143,295,5,2025-08-22,5,Great product and fast delivery.
+1144,2,2,2025-02-17,5,Great product and fast delivery.
+1145,413,10,2025-03-26,3,Product is okay but support was slow.
+1146,255,4,2025-03-09,4,"Works well, slightly expensive."
+1147,207,5,2024-02-25,2,Delivery was late and box was damaged.
+1148,337,3,2024-11-06,1,"Terrible  experience, will not buy again."
+1149,495,2,2024-05-14,4,"Works well, slightly expensive."
+1150,476,7,2025-08-05,5,"Excellent  quality, highly recommended."
+1151,7,10,2024-02-17,3,"Average experience, nothing special."
+1152,362,6,2024-07-12,2,Delivery was late and box was damaged.
+1153,14,3,2024-10-11,5,"Excellent  quality, highly recommended."
+1154,128,4,2024-07-11,4,"Nice product, packaging could be better."
+1155,401,11,2025-07-14,4,"Nice product, packaging could be better."
+1156,365,4,2024-02-08,4,"Nice product, packaging could be better."
+1157,470,9,2025-01-02,4,Good quality  but delivery was slow.
+1158,341,7,2024-04-05,1,"Terrible  experience, will not buy again."
+1159,404,2,2025-01-14,3,Product is okay but support was slow.
+1160,477,12,2024-10-11,2,Quality is below expectations.
+1161,58,10,2024-05-02,1,"Terrible  experience, will not buy again."
+1162,267,11,2024-05-23,2,Quality is below expectations.
+1163,51,6,2024-05-02,5,"Excellent  quality, highly recommended."
+1164,357,8,2025-01-04,4,Good quality  but delivery was slow.
+1165,475,7,2025-12-14,5,Great product and fast delivery.
+1166,307,12,2025-04-16,2,Quality is below expectations.
+1167,300,3,2024-11-15,4,"Works well, slightly expensive."
+1168,78,3,2024-10-08,5,"Value for money, very happy."
+1169,280,9,2024-11-13,2,Delivery was late and box was damaged.
+1170,301,12,2024-11-01,4,"Nice product, packaging could be better."
+1171,398,4,2025-12-04,4,Good quality  but delivery was slow.
+1172,43,2,2024-03-15,5,"Value for money, very happy."
+1173,422,2,2025-09-17,2,Delivery was late and box was damaged.
+1174,390,10,2024-09-11,2,Customer support did not respond.
+1175,136,8,2025-10-04,4,"Works well, slightly expensive."
+1176,149,1,2025-03-09,2,Delivery was late and box was damaged.
+1177,271,12,2024-03-12,4,"Works well, slightly expensive."
+1178,420,2,2024-04-21,5,"Excellent  quality, highly recommended."
+1179,5,3,2025-08-23,4,"Works well, slightly expensive."
+1180,85,9,2025-07-06,5,"Excellent  quality, highly recommended."
+1181,216,4,2024-02-03,3,"Average experience, nothing special."
+1182,130,8,2024-01-28,4,Good quality  but delivery was slow.
+1183,76,11,2024-12-13,4,Good quality  but delivery was slow.
+1184,44,12,2024-12-22,5,"Excellent  quality, highly recommended."
+1185,356,11,2024-06-14,4,Good quality  but delivery was slow.
+1186,459,9,2025-04-15,3,"Average experience, nothing special."
+1187,334,11,2024-01-16,2,Quality is below expectations.
+1188,116,1,2024-12-25,5,"Excellent  quality, highly recommended."
+1189,427,7,2025-03-24,5,Great product and fast delivery.
+1190,120,10,2025-12-17,4,"Works well, slightly expensive."
+1191,126,3,2025-03-14,3,Product is okay but support was slow.
+1192,200,7,2024-01-19,2,Quality is below expectations.
+1193,113,3,2024-03-03,4,"Nice product, packaging could be better."
+1194,443,4,2025-10-25,4,"Works well, slightly expensive."
+1195,444,4,2024-04-26,4,"Nice product, packaging could be better."
+1196,45,8,2025-11-28,4,"Nice product, packaging could be better."
+1197,319,6,2025-08-02,4,"Nice product, packaging could be better."
+1198,336,7,2025-10-20,3,Product is okay but support was slow.
+1199,284,12,2025-11-01,4,"Nice product, packaging could be better."
+1200,483,7,2024-07-24,3,"Average experience, nothing special."

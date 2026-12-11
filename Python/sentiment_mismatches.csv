@@ -1,0 +1,249 @@
+review_id,customer_id,product_id,review_date,rating,review_text,sentiment_score,sentiment,rating_sentiment,mismatch,theme
+3,470,6,2025-06-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+8,114,7,2025-12-19,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+14,69,2,2025-01-19,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+15,271,10,2024-06-24,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+29,150,4,2024-08-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+31,394,9,2024-12-20,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+34,196,2,2025-02-12,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+35,482,11,2024-08-15,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+47,287,1,2024-07-06,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+64,397,6,2025-03-12,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+74,157,5,2024-04-11,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+77,22,9,2025-03-16,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+80,102,12,2025-11-25,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+81,408,9,2024-04-21,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+85,434,3,2024-04-17,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+92,10,8,2025-09-06,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+106,397,4,2024-05-08,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+116,70,6,2025-09-17,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+119,78,12,2024-05-23,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+120,251,4,2024-09-20,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+126,346,8,2025-08-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+128,141,5,2024-11-23,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+130,377,4,2025-03-04,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+132,131,3,2025-12-26,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+142,484,10,2024-11-14,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+148,91,6,2025-10-27,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+171,250,1,2025-07-10,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+175,66,10,2025-10-27,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+177,159,3,2024-03-24,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+183,440,9,2025-06-09,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+185,271,4,2025-09-07,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+194,176,12,2025-01-10,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+197,215,12,2024-12-12,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+202,425,10,2025-12-05,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+206,19,11,2024-07-13,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+212,256,2,2024-01-07,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+220,494,8,2024-03-18,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+221,17,2,2024-04-21,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+233,107,9,2025-09-25,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+236,16,10,2025-12-27,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+253,475,5,2024-01-13,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+255,390,11,2024-10-14,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+258,236,5,2025-06-23,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+267,178,1,2024-03-25,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+269,412,6,2025-09-12,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+270,190,9,2025-02-26,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+271,180,6,2024-03-04,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+276,381,6,2025-09-02,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+277,403,1,2025-12-20,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+283,200,4,2024-08-18,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+285,142,12,2024-11-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+310,40,1,2025-06-15,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+315,304,5,2024-05-22,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+317,163,7,2025-05-16,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+327,123,2,2024-01-12,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+330,129,6,2025-01-27,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+335,240,9,2024-02-04,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+349,77,3,2024-05-20,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+355,264,8,2024-07-26,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+361,159,11,2025-02-22,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+365,203,8,2024-05-05,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+367,115,1,2024-03-08,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+369,359,8,2025-08-15,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+375,495,11,2025-10-03,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+376,68,12,2024-01-05,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+381,262,10,2025-07-12,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+385,6,10,2024-04-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+387,309,9,2024-11-06,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+392,376,8,2025-02-07,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+403,307,3,2025-01-25,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+407,233,5,2025-07-28,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+418,199,6,2025-08-16,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+421,394,10,2024-05-07,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+423,165,7,2025-09-11,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+429,224,6,2025-07-11,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+432,7,3,2024-02-20,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+441,309,8,2025-06-06,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+456,143,5,2024-09-03,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+462,27,11,2025-02-17,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+464,186,9,2025-09-10,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+468,21,3,2025-12-05,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+472,472,5,2024-11-24,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+473,343,2,2024-03-11,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+479,278,3,2025-06-21,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+482,226,6,2025-09-25,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+483,154,1,2025-12-26,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+485,368,5,2025-02-08,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+487,5,3,2025-12-03,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+488,80,1,2025-07-21,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+491,240,7,2024-04-17,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+492,276,6,2024-08-11,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+495,395,10,2025-04-06,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+499,43,5,2024-10-21,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+506,140,3,2024-03-03,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+507,418,2,2024-05-07,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+508,304,7,2025-08-10,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+515,246,10,2024-11-09,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+516,113,2,2025-08-05,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+526,374,6,2024-09-26,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+528,356,9,2025-01-17,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+541,463,5,2024-01-04,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+544,348,5,2024-10-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+546,326,9,2024-05-27,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+547,291,2,2025-10-11,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+555,17,2,2025-10-02,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+559,469,3,2024-02-06,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+563,423,3,2024-11-21,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+564,458,12,2025-01-11,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+565,472,11,2024-10-15,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+574,53,3,2024-10-06,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+575,289,7,2025-03-10,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+579,374,12,2025-03-04,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+589,225,8,2024-09-16,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+590,145,9,2025-07-24,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+593,360,1,2025-06-23,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+595,248,3,2025-07-11,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+601,452,1,2025-02-13,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+604,262,10,2024-09-01,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+610,259,9,2025-04-05,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+614,422,10,2024-05-09,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+620,6,2,2024-07-24,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+622,317,5,2025-01-16,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+626,95,11,2025-11-20,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+641,350,3,2024-02-28,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+643,347,7,2024-02-04,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+647,410,11,2024-12-19,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+648,94,6,2025-06-10,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+652,441,11,2024-04-22,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+653,488,10,2025-02-25,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+660,193,12,2024-02-27,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+662,451,5,2024-07-23,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+663,182,1,2024-02-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+671,497,10,2025-02-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+672,363,7,2024-07-02,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+680,70,5,2025-03-17,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+686,47,8,2025-08-17,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+692,384,5,2024-09-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+695,469,7,2025-01-27,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+699,379,7,2025-02-12,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+705,76,9,2025-04-10,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+707,424,5,2025-11-23,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+710,389,1,2025-05-03,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+711,357,9,2025-09-03,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+719,166,12,2025-04-25,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+727,70,4,2024-06-16,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+728,498,1,2024-08-16,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+730,251,11,2024-10-08,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+733,40,7,2025-12-21,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+735,325,2,2025-12-09,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+737,7,4,2024-12-15,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+739,126,9,2024-10-26,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+743,201,1,2025-12-25,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+744,266,10,2024-04-14,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+747,418,2,2024-12-20,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+749,187,12,2025-02-28,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+766,105,11,2024-02-19,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+772,139,10,2025-03-06,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+778,406,11,2024-03-22,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+786,316,9,2025-05-15,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+790,87,1,2024-03-03,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+795,132,3,2024-02-10,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+798,7,1,2025-12-08,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+799,280,11,2025-03-09,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+805,45,6,2024-12-06,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+808,198,1,2024-06-15,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+814,371,8,2024-06-02,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+821,81,2,2024-12-17,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+823,56,3,2024-09-23,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+826,425,9,2025-06-17,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+831,339,12,2024-12-20,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+832,336,3,2024-08-01,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+838,95,6,2025-03-10,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+839,410,8,2024-12-07,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+848,491,10,2024-12-21,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+854,21,1,2025-01-13,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+858,294,10,2025-09-04,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+860,364,10,2025-09-10,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+863,327,6,2025-04-10,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+865,79,10,2025-01-28,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+873,116,8,2025-09-22,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+875,359,9,2024-05-21,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+877,252,8,2025-11-03,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+878,479,8,2025-01-24,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+885,294,11,2024-01-12,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+888,142,11,2025-03-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+900,40,7,2024-03-10,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+902,83,5,2024-11-08,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+903,457,10,2025-12-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+904,276,1,2024-11-02,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+906,462,6,2025-04-09,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+907,1,11,2024-12-15,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+912,191,9,2024-11-25,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+919,77,9,2025-07-26,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+922,254,8,2025-08-18,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+925,147,11,2024-08-23,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+933,19,6,2025-09-28,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+939,405,6,2024-03-08,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+947,212,3,2024-04-20,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+949,372,5,2024-01-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+964,44,7,2024-11-09,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+974,397,1,2024-11-02,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+984,109,10,2024-08-20,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+990,99,4,2025-01-28,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+994,476,8,2024-03-01,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+995,129,8,2025-02-07,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+996,486,12,2024-05-10,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+997,163,7,2025-07-13,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1012,412,3,2025-12-14,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1013,266,4,2025-01-13,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1014,387,4,2025-11-14,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1017,118,1,2024-07-09,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1018,468,9,2024-07-19,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1019,333,11,2025-12-03,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1024,301,7,2025-10-06,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1036,428,3,2024-09-01,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1037,498,9,2025-03-23,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1038,406,11,2024-02-27,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1057,159,7,2024-12-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1058,251,4,2025-09-21,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1059,80,9,2024-10-03,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1065,71,7,2025-12-05,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1066,175,8,2024-11-05,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1067,323,1,2024-11-03,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1077,241,9,2025-09-16,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1090,500,7,2024-09-17,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1091,252,8,2024-01-22,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1092,106,8,2025-03-04,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1101,460,12,2025-04-22,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1105,135,9,2024-03-02,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1107,304,9,2024-12-23,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1110,328,12,2024-05-15,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1115,108,1,2025-05-05,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1119,365,3,2024-09-09,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1131,126,11,2025-03-27,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1145,413,10,2025-03-26,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1151,7,10,2024-02-17,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1159,404,2,2025-01-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1160,477,12,2024-10-11,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1162,267,11,2024-05-23,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1166,307,12,2025-04-16,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1174,390,10,2024-09-11,2,Customer support did not respond.,0.4019,Positive,Negative,True,Support
+1181,216,4,2024-02-03,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1186,459,9,2025-04-15,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
+1187,334,11,2024-01-16,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1191,126,3,2025-03-14,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1192,200,7,2024-01-19,2,Quality is below expectations.,0.0,Neutral,Negative,True,Quality
+1198,336,7,2025-10-20,3,Product is okay but support was slow.,0.6124,Positive,Neutral,True,Support
+1200,483,7,2024-07-24,3,"Average experience, nothing special.",-0.3089,Negative,Neutral,True,General Experience
